@@ -45,7 +45,7 @@ function App() {
         <div className="input-section">
           <input
             type="text"
-            placeholder="Add your list here.."
+            placeholder="Add your list here..."
             value={input}
             onChange={(e) => setInput(e.target.value)}
             onKeyPress={handleKeyPress}
